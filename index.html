@@ -1,18 +1,117 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
+      
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Webseitenversuch Version 1!</title>
-</head>
+    <!-- Verfügbare Breite auf Bildschirmgröße skalieren-->
+    <!--Zuständig für die Darstellung der jeweililgen Bildschirmbreite-->
+    <title>CO2-Footprint/ChristianF</title> <!-- title ist der Webseite (im Browser) -->
+    <link rel="stylesheet" href="flexbox-mediaqueries-3stufig.css">
+    <!-- Verlinkung der CSS-Datei, welche unser Erscheinungsbild ändert -->
+    <!--keine Links sondern verweisen auf andere (ind diesem Fall CSS) Ressourcen -->
+    <!-- integrity und crossorigin nochmals hinzufügen und nachsehen ?-->
+    </head>
 
 <body>
-    <h1>Müsste meine Überschrift sein!</h1>
-    <p>Hier müsste mein Text stehen!!</p>
-    <p>änderungen und speichern</p>
-    <p>Hier müsste mein zweiter Text stehen!!</p>
-    <p>Eine Leerzeile zwischen Text zwei und diesem hier?</p>
-</body>
+    <!--Überschrift und Untertitel - h1,h2 usw sind jeweilige Studen von Überschriften-->
+    <!--div ist wie ein Abteil/Kapitel, was alles darunter zusammengehört-->
+    <div class="heading-container">
+        <div class="Item1">
+            <h1>CO2-Footprint</h1>
+        </div>
+        <div class="Item2">
+            <img src="CO2-Logo.png" alt="CO2-Emmissionssteigerung">
+        </div>
+    </div>
 
+<!--          ------------------------------------------------------------------------------------------------------------------------------   -->
+<div class="container">
+    <div class="Item3">
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#my-table">Emissionstabelle</a></li>
+            <li><a href="http://127.0.0.1:5500/Unterordner/index2.html">Über UNS</a></li>
+            <li><a href="https:iu.de">Kooperation IU</a></li>
+        </ul>
+    </nav>
+    </div>
+<!--          ------------------------------------------------------------------------------------------------------------------------------   -->
+
+<script>
+    function switchDirection(direction) {
+       document.documentElement.setAttribute("dir", direction);
+    }   
+
+
+</script>
+
+<div class="Item4">
+<button onclick="switchDirection('ltr')">Deutsch/Englisch</button>
+<button onclick="switchDirection('rtl')">عربي/עִברִית</button>
+</div>
+
+<div class="Item5">
+    <p>In der nachfolgenden Tabelle erhält man die CO2-Emmissionswerte verschiedener Länder weltweit (Bezugsjahr 2018 Quelle: EU-Kommission). Die
+            Platzierung richtet sich an die gesamte Anzahl der Tonnen Im Suchbutton ist es möglich die Länder, Unternehmen, Anzahl Millionen Tonnen sowie Ranking zu filtern. Auch die jeweiligen Spalten können geordnet werden. </p>
+</div>
+</div>
+
+
+<!--          ------------------------------------------------------------------------------------------------------------------------------   -->
+
+<table id="my-table">
+    <caption> <input type="text" id="Filtern" onkeyup="filterTable()" placeholder="Suche ... "> </caption>
+
+	<thead>
+	<tr>
+		<th onclick="sortTable(0)"><span style="cursor:pointer;">Länder</span></th>
+		<th onclick="sortTable(1)"><span style="cursor:pointer;">Unternehmen</span></th>
+		<th onclick="sortTable(2)"><span style="cursor:pointer;">Anzahl Millionen Tonnen</span></th>
+        <th onclick="sortTable(3)"><span style="cursor:pointer;">Ranking</span></th>
+	</tr>
+
+	</thead>
+	<tbody>
+	<tr>
+		<td>China</td>
+        <td>Jinneng Group</td>
+		<td>11.256</td>
+        <td>01</td>
+	</tr>
+	<tr>
+	    <td>USA</td>
+        <td>ExxonMobil</td>
+        <td>5.275</td>
+        <td>02</td>
+	</tr>
+	<tr>
+		<td>Indien</td>
+        <td>Coal India</td>
+        <td>2.622</td>
+        <td>03</td>
+	</tr>
+     <tr>
+            <td>Deutschland</td>
+            <td>RWE</td>
+            <td>753</td>
+            <td>04</td>
+     </tr>
+	</tbody>
+</table>
+
+    <!--          ------------------------------------------------------------------------------------------------------------------------------   -->
+
+<footer>
+    <ul> 
+        <button type="button" onclick="alert('Der Schutz Ihrer persönlichen Daten ist uns wichtig. Auf dieser Webseite werden keine personenbezogenen Daten ohne Ihre Zustimmung gespeichert oder an Dritte weitergegeben. Bei Kontrolle dieser Fallstudie bin ich gerne für Verbesserungsvorschläge und/oder ein Feedback offen. Wir behandeln Ihre Angaben vertraulich.')">Datenschutz</button>
+        <button type="button" onclick="alert('Verantwortlich für den Inhalt dieser Webseite ist Christian F. Kontakt: ... ')">Impressum</button>
+    </ul>
+</footer>
+
+</body>    
+
+    <script type="text/javascript" src="scripts.js"></script> 
 </html>

@@ -1,0 +1,234 @@
+
+body {
+    background-color: rgb(207, 204, 205);           /*Hintergrundfarbe der Webseite*/
+    font-family:'Arial', sans-serif;
+
+    display:flex;                       /*gesamte Webseite wie ein Flex-Container*/
+    flex-wrap: wrap;                    /*Elemente umbrechen, wenn nicht genug Platz*/             
+}
+* {
+    box-sizing: border-box;        /*Padding und Border werden in der Gesamtbreite und -höhe eines Elements berücksichtigt*/
+}
+
+header {
+    background-color: rgb(33, 16, 95);         /*Kopfzeilen Hintergrundfarbe*/
+    color:rgb(252, 251, 251);                  /*Kopfzeilen Schriftfarbe*/
+    padding:1em;
+
+    flex-basis: 100%;                          /*Kopfzeile nimmt die gesamte Breite ein*/
+}
+
+
+.heading-container {
+    display: flex;   
+    width: 100%;                                               
+    justify-content: center;                     /*Kopfzeile zentriert*/                  
+}
+
+
+
+/*-------------------------------------------------------------------------------------------*/
+
+@media screen and (max-width: 767px){                  /*für Bildschirme kleiner/gleich 1023px Breite*/
+   
+
+
+.heading-container {
+    flex-direction: row; 
+    align-items: center; 
+    
+}
+
+ body {
+        h1{ 
+                color:rgb(189, 248, 149);
+                text-align: center; 
+                padding-top:20px;   
+                padding-left: 30px;
+            }
+
+        img {
+                padding-left: 20px;                   /*Logo hat nach rechts px Abstand*/
+                width: 40%;
+                text-align: end;
+                padding-top: 25px;
+                height: auto;  
+            }   
+    }
+
+
+
+
+}
+
+
+
+
+@media screen and (min-width: 768px) and (max-width: 1023px){       /*für Bildschirme zwischen 768px und 1023px Breite*/
+    body {
+        h1{ 
+                color:rgb(100, 182, 46);
+                float: center; 
+                text-align: center;
+                padding-top:25px;}
+        img {
+                padding-left: 20px;                   /*Logo hat nach rechts px Abstand*/
+                width: 20%;
+                height: auto;   
+                padding-top: 30px; 
+            }
+
+            
+        
+    }
+}
+
+@media screen and (min-width: 1024px){                 /*für Bildschirme größer/gleich 1024px Breite (Desktopbreite)*/
+      body {
+            
+            h1{ 
+                color:rgb(54, 126, 6);
+                float: center; 
+                text-align: center;
+                padding-top:20px;}
+            img {
+                padding-left: 20px;                   /*Logo hat nach rechts px Abstand*/
+                width: 20%;
+                            align-items: center; 
+                            padding-top: 25px;
+            }         
+    }
+}
+
+
+
+
+/*-------------------------------------------------------------------------------------------*/
+nav a {
+    color:rgb(252, 251, 251);}
+a:hover {                                    /*Hoover ändert den Stil des Links beim drüberfahren (Fett)*/
+    font-weight: bold;}
+
+a {
+    text-decoration: none;  }                    /*keine Unterstreichung bei Links*/                   
+
+ul {
+    list-style-type: none; /*keine Aufzählungszeichen bei der Liste*/
+   
+}                   
+
+nav {                                            /*unser Menü*/
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: rgba(13, 60, 87, 0.623);         /*Linkmenü Hintergrundfarbe*/
+    
+}
+
+.container {
+    display: flex;
+    flex-direction: space-between; 
+    flex-wrap: wrap; 
+    justify-content: space-between;               /*damit die Nav und rtl ltr abstand haben*/
+}
+
+
+
+@media screen and (max-width: 767px){          /*für Handy komplette Navigation auf ganzer Breite sichtbar*/
+    nav {
+        flex-basis: 100%;
+        text-align: start;
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+
+
+    .container {
+        flex-direction: column; 
+            }
+
+}
+
+
+@media screen and (min-width: 768px) and (max-width: 1023px){       /*für Bildschirme (Tablets) zwischen 768px und 1023px Breite*/
+    nav {
+        flex-basis: 100%;
+        padding-top: 25px;
+        padding-bottom: 25px;
+        padding-right: 20px;
+    }
+}
+
+
+@media screen and (min-width: 1024px){
+ 
+  nav {
+        flex-basis: 100%;
+        padding-top: 25px;
+        padding-bottom: 25px;
+        padding-right: 20px;
+    }
+    p{
+        
+        padding-top: 20px;
+        text-align: justify;               /*Blocksatz*/
+        text-align: center;
+        
+    }
+
+}
+
+
+
+
+
+
+
+/*-------------------------------------------------------------------------------------------*/
+
+table {
+    flex-basis: 100%;
+    flex-direction: column; 
+    text-align: center; 
+    background-color: beige; 
+    width: 100%;
+
+}
+
+table caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+    background-color: beige; 
+}
+
+table, th, td  {
+    border: 0.5px solid rgba(23, 84, 119, 0.623);
+    margin: 10px;
+    padding: 10px;
+    table-layout: fixed;
+    text-align: center;
+    border-collapse: collapse;                    /* Tabellenränder zusammenführen*/
+}  
+                           
+        
+/*-------------------------------------------------------------------------------------------*/
+footer{
+    flex-basis: 100%;
+    display: flex;
+    justify-content: center;                     /*Footer zentriert*/ 
+}
+
+footer {
+    background-color: rgba(23, 84, 119, 0.623);
+}
+
+footer ul button { 
+    border: none;
+    color: rgba(23, 84, 119, 0.623);
+    background-color: rgba(246, 246, 247, 0.623);
+    font-weight: bold;
+    text-align: center;
+    display: inline; 
+}
+
+
+
